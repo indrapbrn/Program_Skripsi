@@ -49,7 +49,7 @@ MyDrive/
 │   ├── ...
 │   └── bi_rate_2026.csv
 └── tuning_final/
-    └── (seluruh isi folder tuning_final)
+    └── (seluruh isi file .zip tuning_final)
 ```
 
 ---
