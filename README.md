@@ -7,6 +7,9 @@ Repositori ini berisi source code skripsi dengan judul **"Peramalan Multivariat 
 | **Nama** | Kadek Indra Pebriana |
 | **Program Studi** | Informatika |
 | **Institusi** | Institut Bisnis dan Teknologi Indonesia, Bali |
+| **Repositori GitHub** | [github.com/indrapbrn/Program_Skripsi](https://github.com/indrapbrn/Program_Skripsi) |
+
+> **Menerima file dalam format ZIP?** README ini disertakan di dalam ZIP sebagai panduan. Jika ada yang kurang jelas atau file tidak lengkap, buka repositori GitHub di atas: https://github.com/indrapbrn/Program_Skripsi
 
 ---
 
@@ -49,7 +52,7 @@ MyDrive/
 │   ├── ...
 │   └── bi_rate_2026.csv
 └── tuning_final/
-    └── (seluruh isi file .zip tuning_final)
+    └── (seluruh isi folder tuning_final)
 ```
 
 ---
@@ -88,3 +91,4 @@ Program Studi Informatika, Institut Bisnis dan Teknologi Indonesia, Bali
 |---|---|
 | **Email** | [kadekindra784@gmail.com](mailto:kadekindra784@gmail.com) |
 | **WhatsApp** | [+62 895-3971-19339](https://wa.me/62895397119339) |
+| **GitHub** | [github.com/indrapbrn/Program_Skripsi](https://github.com/indrapbrn/Program_Skripsi) |
